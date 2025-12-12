@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data and artifacts
+Dataset/
+artifacts/
+d3rlpy_logs/
+
+# Streamlit and logs
+.streamlit/
+
+# Samples
+sample_*.csv
+
+# OS junk
+.DS_Store
+
